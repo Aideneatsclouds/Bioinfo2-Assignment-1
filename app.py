@@ -4,6 +4,8 @@ from Bio import Entrez
 from Bio.SeqUtils.ProtParam import ProteinAnalysis
 
 from src.assignment1.conservation_page import render_conservation_connectivity_page
+from src.assignment1.conservation_page import render_conservation_connectivity_page
+from src.sequence_matching import show_sequence_matching
 
 
 Entrez.email = "ythinaharan@gmail.com"
@@ -371,6 +373,7 @@ lab_selection = st.sidebar.radio(
         "Lab 1: Sequence Retrieval & Analysis",
         "Lab 2: Pairwise Sequence Alignment",
         "Assignment 1: Conservation & Connectivity (MAPK1)",
+        "Lab 3: Sequence Matching",
     ],
 )
 
@@ -521,3 +524,9 @@ elif lab_selection == "Lab 2: Pairwise Sequence Alignment":
 # ==========================================
 elif lab_selection == "Assignment 1: Conservation & Connectivity (MAPK1)":
     render_conservation_connectivity_page()
+
+
+# VIEW 4: LAB 3 (SEQUENCE MATCHING)
+# ==========================================
+elif lab_selection == "Lab 3: Sequence Matching":
+    show_sequence_matching()
